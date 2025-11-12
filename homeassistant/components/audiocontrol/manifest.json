@@ -1,0 +1,19 @@
+{
+  "domain": "audiocontrol",
+  "name": "AudioControl AV Receivers",
+  "codeowners": ["@your-username"],
+  "config_flow": true,
+  "documentation": "https://www.home-assistant.io/integrations/audiocontrol",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "ssdp": [
+    {
+      "deviceType": "urn:schemas-upnp-org:device:MediaRenderer:1",
+      "manufacturer": "AudioControl"
+    },
+    {
+      "deviceType": "urn:schemas-upnp-org:device:MediaRenderer:2",
+      "manufacturer": "AudioControl"
+    }
+  ]
+}
